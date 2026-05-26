@@ -7,7 +7,6 @@ SFE_UBLOX_GNSS myGNSS;
 #define MY_MEAS_ID UBX_RXM_MEAS50
 
 bool net_joined = false;
-bool joining_in_progress = false;
 
 unsigned long lastSendTime = 0;
 const unsigned long MIN_SEND_INTERVAL = 180000; // 3 minutes in ms
@@ -204,7 +203,7 @@ void setup() {
     Serial.println("Join() error!");
 
   
-  Serial.println("Init GNNS");
+  Serial.println("Init GNSS");
   Wire.begin();
   myGNSS.enableDebugging();
   if (myGNSS.begin() == false) //Connect to the u-blox module using Wire port
@@ -368,7 +367,6 @@ void onRx(uint8_t RxPort, uint8_t RxData[], uint8_t RxSize)
 
 void onJoin(uint8_t join_ok){
   net_joined = join_ok;
-  joining_in_progress = false;
   if(join_ok){
     Serial.println("Net Joined");
   }else{

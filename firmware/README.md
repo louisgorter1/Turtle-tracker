@@ -32,9 +32,9 @@ The LDC1612 is driven directly via I2C (no additional library needed).
 
 ## Setting up credentials
 
-1. Copy `secrets.example.h` to `secrets.h` in this folder:
+1. Copy `secrets.example.h` to `secrets.h` in the same folder:
    ```
-   cp firmware/secrets.example.h firmware/secrets.h
+   cp firmware/turtle-tracker/secrets.example.h firmware/turtle-tracker/secrets.h
    ```
 2. Open `secrets.h` and fill in the four arrays with the bytes shown in your TTN console under **End devices → [your device] → Overview**:
    - `devEUI` — device EUI (8 bytes, MSB first)
@@ -47,7 +47,7 @@ The LDC1612 is driven directly via I2C (no additional library needed).
 
 ## Flashing and joining TTN on land
 
-1. Open `turtle-tracker.ino` in the Arduino IDE.
+1. Open `firmware/turtle-tracker/turtle-tracker.ino` in the Arduino IDE.
 2. Select **Move-X Cicerone** as the board (install the Move-X board support package first).
 3. Open the Serial Monitor at **115200 baud**.
 4. Flash the sketch. You should see:

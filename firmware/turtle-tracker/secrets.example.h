@@ -1,3 +1,4 @@
+#pragma once
 // ---------------------------------------------------------------
 // Copy this file to secrets.h and fill in your TTN credentials.
 // secrets.h is listed in .gitignore and must never be committed.
