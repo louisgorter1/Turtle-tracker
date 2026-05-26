@@ -6,8 +6,6 @@ Built as a Final Major Project for Year 3 Computer Science. The tag attaches to 
 
 ![Node-RED pipeline](docs/flow-overview.png)
 
-> **Full project report:** [docs/final-report.pdf](docs/final-report.pdf)
-
 ---
 
 ## How it works
@@ -50,7 +48,7 @@ See [`hardware/wiring.md`](hardware/wiring.md) for pin assignments and I2C addre
 
 ## Firmware state machine
 
-The firmware (`firmware/turtle-tracker.ino`) runs a four-state machine that minimises awake time:
+The firmware (`firmware/turtle-tracker/turtle-tracker.ino`) runs a four-state machine that minimises awake time:
 
 ```
 WAITING_TO_SURFACE
@@ -89,8 +87,8 @@ The Node-RED pipeline runs on FlowFuse. See [`backend/README.md`](backend/README
 ### Firmware
 
 1. Install required Arduino libraries — see [`firmware/README.md`](firmware/README.md).
-2. Copy `firmware/secrets.example.h` → `firmware/secrets.h` and fill in your TTN credentials.
-3. Flash `firmware/turtle-tracker.ino` to the Move-X Cicerone board.
+2. Copy `firmware/turtle-tracker/secrets.example.h` → `firmware/turtle-tracker/secrets.h` and fill in your TTN credentials.
+3. Flash `firmware/turtle-tracker/turtle-tracker.ino` to the Move-X Cicerone board.
 
 ### Backend
 
